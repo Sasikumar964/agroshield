@@ -36,3 +36,10 @@ dist-ssr
 .env.*
 .env.local
 
+# Vercel and build outputs
+.vercel
+.vercel/
+dist
+.output
+
+
